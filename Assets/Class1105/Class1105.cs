@@ -6,7 +6,6 @@ public class Class1105 : MonoBehaviour
     [SerializeField] private GameObject m_gameObject;
     [SerializeField] private int _poolsize = 50;
     private readonly Queue<GameObject> _Pool = new Queue<GameObject>();
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     private void Awake()
     {
